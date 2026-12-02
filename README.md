@@ -2,6 +2,7 @@
 
 ## Team Details
 * **Student 1:** Bar Nahman | 207851213
+* **student 2:** Oudai Jumma | 206977902
 * **Course:** 61756 - Software Engineering Methods, Braude College of Engineering, Karmiel
 
 ## 3-Layer System Architecture
